@@ -85,7 +85,7 @@ Notes:
 - **`ci.yml`**: `just check` plus `go test ./...` on every push and PR.
 - **`chr-integration.yml`**: the live-CHR suite, `workflow_dispatch`-only.
 - **`auto-merge.yml`**: auto-merges PRs labelled `dependencies`.
-- **Dependabot** opens `github-actions` PRs weekly. Go has no native 14-day
+- **Dependabot** opens `github-actions` PRs weekly. Go has no native 7-day
   cooldown gate, so there is **no** dependency-upgrade workflow for Go
   modules; upgrade them by hand (`go get -u ./...`).
 
